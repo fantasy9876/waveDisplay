@@ -1,0 +1,7 @@
+interface:
+  display_name: "Sticker Director Viet"
+  short_description: "Tạo prompt sticker cá nhân hóa từ ảnh"
+  default_prompt: "Use $sticker-director-viet to create a Vietnamese sticker pack from an uploaded character photo."
+
+policy:
+  allow_implicit_invocation: true
